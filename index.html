@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoService — автосервис</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">AutoService</a>
+            <button class="theme-toggle" id="theme-toggle"
+    type="button" aria-label="Включить тёмную тему">
+    🌙
+</button>
+
+<button class="menu-toggle" id="menu-toggle"
+    type="button" aria-label="Открыть меню"
+    aria-expanded="false" aria-controls="site-nav">
+    ☰
+</button>
+
+<nav class="nav" id="site-nav">
+                <a href="#home">Главная</a>
+                <a href="#services">Услуги</a>
+                <a href="#about">О нас</a>
+                <a href="#faq">Вопросы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+
+        <!-- Главный экран -->
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>Надёжный автосервис для вашего автомобиля</h1>
+                <p>Профессиональный ремонт и обслуживание автомобилей.</p>
+                <a href="#contacts" class="btn">Оставить заявку</a>
+            </div>
+        </section>
+
+        <!-- Услуги -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2>Наши услуги</h2>
+
+                <div class="service-list">
+                    <div class="service-card">
+                        <h3>Диагностика</h3>
+                        <p>Проверка технического состояния автомобиля.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Ремонт двигателя</h3>
+                        <p>Поиск и устранение неисправностей двигателя.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Замена масла</h3>
+                        <p>Замена моторного масла и технических жидкостей.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О нас -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2>О нашем автосервисе</h2>
+                <p>
+                    AutoService — это учебный проект автосервиса,
+                    который предлагает услуги по диагностике,
+                    ремонту и обслуживанию автомобилей.
+                </p>
+            </div>
+        </section>
+        <!-- Часто задаваемые вопросы -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2>Часто задаваемые вопросы</h2>
+
+                <div class="faq-list">
+
+                    <details class="faq-item">
+                        <summary>Какие услуги предоставляет автосервис?</summary>
+                        <p>Мы предлагаем диагностику, ремонт двигателя,
+                        замену масла и техническое обслуживание автомобилей.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Нужно ли записываться заранее?</summary>
+                        <p>Да, рекомендуем заранее оставить заявку,
+                        чтобы выбрать удобное время обслуживания.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Можно ли провести диагностику автомобиля?</summary>
+                        <p>Да, мы проводим диагностику для проверки
+                        технического состояния автомобиля.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Как оставить заявку?</summary>
+                        <p>Заполните форму на сайте, указав своё имя
+                        и электронную почту.</p>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+        <!-- Контакты и заявка -->
+        <section class="contacts" id="contacts">
+            <div class="container">
+                <h2>Оставить заявку</h2>
+                <p>Заполните форму, и мы свяжемся с вами.</p>
+
+                <form id="contact-form">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Введите имя" required>
+
+                    <label for="email">Ваш email:</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Введите email" required>
+
+                    <button type="submit" class="btn">
+                        Отправить заявку
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 AutoService. Учебный проект.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
